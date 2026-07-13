@@ -15,7 +15,7 @@ function About({setPage}) {
         <h2>
           Your Trusted Partner for
           <span> Memorable Journeys</span>
-        </h2>
+        </h2> 
 
         <p>
           We believe every journey should be unforgettable. Our travel experts
